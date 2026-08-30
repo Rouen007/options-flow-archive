@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kev Options Flow Distill"
+  short_description: "蒸馏 Kev 期权流、GEX 与结构单框架"
+  default_prompt: "Use $kev-options-flow-distill to 蒸馏 Kev 最新 Discord 发言，并转成我的日内交易检查清单。"
