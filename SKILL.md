@@ -14,9 +14,9 @@ Use this skill for Kev-style Discord trading research and practical translation 
      `python3 /Users/rouen/.claude/skills/discord/cli.py fetch <channel-alias-or-id> --hours <N> --out /private/tmp/<name>.json`.
      Use OpenCLI/browser/CDP only as a fallback when the REST CLI fails or when visible UI-only content is required.
    - Known useful channels from the first sample:
-     - `naigai-main` / `1424190239013863489/1424196494164230228` (`多喝奶盖能米子繁殖` / `交易讨论区`)
-     - `flyinghigh-main` / `1412914633978810370/1438565012695420999` (`FlyingHigh's Club` / `交易讨论区`)
-     - `flyinghigh-kevin` / `1438693344011227176` (`FlyingHigh's Club` / `kevin-频道`)
+     - `naigai-main` / `<GUILD_ID>/<CHANNEL_ID>` (`Trading-Group-A` / `交易讨论区`)
+     - `trading-group-b-main` / `<GUILD_ID>/<CHANNEL_ID>` (`Trading-Group-B` / `交易讨论区`)
+     - `trading-group-b-kevin` / `<CHANNEL_ID>` (`Trading-Group-B` / `kevin-频道`)
    - If local temp files exist, reuse them when the user explicitly says "same data": `/tmp/kev_naigai_discord.json`, `/tmp/kev_feijie_discord.json`.
    - Always record the sampling window and coverage stats before distilling: server/channel, fetch time, message count, oldest/newest timestamp, author counts when available, and whether voice/images/quotes limited interpretation. Append durable notes to `references/sample_windows.md` when the user wants ongoing refinement.
 2. Filter high-signal lines.
